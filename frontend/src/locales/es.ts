@@ -11,23 +11,27 @@ export const es = {
       projects: "Proyectos",
     },
   },
+  home: {
+    profession: "Desarrollador Web Full Stack",
+    title: "Hola, soy Zahid. Diseño y construyo aplicaciones web modernas",
+    firstSubtitle:
+      "Soy un desarrollador web full-stack de Mexico, actualmente residiendo en Mérida, Yucatán. Me apasiona transformar ideas en aplicaciones reales y funcionales.",
+    secondSubtitle:
+      "Si eres un negocio buscando mejorar tu presencia digital o un reclutador interesado en mi perfil, estaré mas que encantado de conectar contigo.",
+    firstContactText: "Quiero un sitio web",
+    secondContactText: "Busco contratar",
+  },
   about: {
     title: "Acerca de mí",
-    firstParagraph: `De la mano de mi Tech Stack, enfocado tanto en el frontend como en el
-        backend, soy una persona a la que le gustan los retos, ya que no solo me
-        ponen a prueba, sino que también me impulsan a innovar y crear código
-        que no solo ofrezca soluciones eficientes, sino que también brinde a los
-        usuarios experiencias que satisfagan sus necesidades.`,
-    secondParagraph: `Gracias a mi experiencia como comerciante, me considero una persona
-        responsable y observadora al momento de comprender las necesidades de
-        los usuarios, lo cual me motiva a seguir aprendiendo y a desarrollar
-        soluciones que reflejen mis habilidades y compromiso en cada proyecto en
-        el que participo.`,
+    firstParagraph: `Apasionado por la tecnología, soy un desarrollador web full-stack comprometido con crear aplicaciones que generen experiencias agradables para las personas. Considero que la clave de un gran sitio web está en comprender las necesidades de quienes lo utilizan, filosofía que me impulsa a desarrollar experiencias digitales intuitivas, funcionales y memorables`,
+    secondParagraph: ``,
   },
   contact: {
     title: "Contacto",
-    text: `¿Tienes una propuesta, colaboración o pregunta?
+    firstParagraph: `¿Tienes una propuesta, colaboración o pregunta?
   Estoy abierto a nuevas oportunidades.`,
+    secondParagraph: "Construyamos algo juntos!",
+    opportunitiesText: "Abierto a nuevas oportunidades",
   },
   projects: {
     grid: {
@@ -103,5 +107,8 @@ export const es = {
       liveLink: "https://mrfoxrookie.github.io/web_project_coffeeshop/",
     },
   },
-  footer: { text: "Zahid Tejeda Amaro. Todos los derechos reservados." },
+  footer: {
+    thanks: "Gracias por visitar mi portafolio",
+    text: "Zahid Tejeda Amaro. Todos los derechos reservados.",
+  },
 };

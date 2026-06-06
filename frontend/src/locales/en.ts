@@ -10,6 +10,16 @@ export const en = {
       projects: "Projects",
     },
   },
+  home: {
+    profession: "Full Stack Web Developer",
+    title: "Hi, I'm Zahid. I design and build modern web applications.",
+    firstSubtitle:
+      "I'm a full-stack web developer from Mexico, currently based in Mérida, Yucatán. I'm passionate about transforming ideas into real and functional applications.",
+    secondSubtitle:
+      "If you're a business looking to improve your digital presence or a recruiter interested in my profile, I'd be more than happy to connect with you.",
+    firstContactText: "I Need a Website",
+    secondContactText: "I'm Looking to Hire",
+  },
   about: {
     title: "About Me",
 
@@ -19,8 +29,10 @@ export const en = {
   },
   contact: {
     title: "Contact",
-    text: `Do you have a proposal, collaboration opportunity, or question?
+    firstParagraph: `Do you have a proposal, collaboration opportunity, or question?
   I'm open to new opportunities.`,
+    secondParagraph: "Let's create something together!",
+    opportunitiesText: "Open to new opportunities",
   },
   projects: {
     grid: {
@@ -84,6 +96,7 @@ export const en = {
     },
   },
   footer: {
+    thanks: "Thanks for visiting my portfolio",
     text: "Zahid Tejeda Amaro. All rights reserved.",
   },
 };

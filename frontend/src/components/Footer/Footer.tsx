@@ -14,26 +14,26 @@ function Footer() {
           href="https://github.com/MrFoxRookie"
           target="_blank"
           rel="noreferrer"
+          aria-label="GitHub profile"
         >
-          <img
-            src={githubIcon}
-            alt="Icono de GitHub"
-            className={styles.footerIcon}
-          />
+          <img src={githubIcon} alt="GitHub" className={styles.footerIcon} />
         </a>
 
         <a
           href="https://www.linkedin.com/in/zahid-tejeda-amaro/"
           target="_blank"
           rel="noreferrer"
+          aria-label="LinkedIn profile"
         >
           <img
             src={linkedinIcon}
-            alt="Icono de LinkedIn"
+            alt="LinkedIn"
             className={styles.footerIcon}
           />
         </a>
       </div>
+
+      <p className={styles.footerThanks}>{texts.footer.thanks}</p>
 
       <p className={styles.footerCopyright}>
         © {new Date().getFullYear()} {texts.footer.text}

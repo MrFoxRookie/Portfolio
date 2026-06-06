@@ -1,0 +1,57 @@
+.home {
+  display: flex;
+  justify-content: center;
+}
+
+.homeContainer {
+  /* max-width: 1290px; */
+  padding: 80px 0;
+}
+
+.homeProfession {
+  font-size: 44px;
+  margin: 0;
+  font-weight: 700;
+
+  color: #425466;
+}
+
+.homeTitle {
+  font-size: 64px;
+  color: #1f2937;
+  font-weight: 700;
+}
+
+.homeSubtitle {
+  font-size: 38px;
+  color: #425466;
+  font-weight: 700;
+}
+
+.homeContactsContainer {
+  display: flex;
+  gap: 30px;
+}
+
+.homeLink {
+  text-decoration: none;
+}
+
+.homeContactContainer {
+  background-color: #1f2937;
+  width: 500px;
+  height: 90px;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  margin-top: 40px;
+}
+
+.homeContactText {
+  color: white;
+  font-size: 40px;
+}
+
+.homeContactIcon {
+  width: 60px;
+}

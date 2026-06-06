@@ -1,4 +1,4 @@
-// import styles from "./Main.module.css";
+import styles from "./Main.module.css";
 import { Routes, Route } from "react-router-dom";
 import Home from "../Home/Home";
 import About from "../About/About";
@@ -8,17 +8,19 @@ import ProjectDetail from "../ProjectDetail/ProjectDetail";
 
 function Main() {
   return (
-    <Routes>
-      <Route path="/" element={<Home />} />
+    <div className={styles.main}>
+      <Routes>
+        <Route path="/" element={<Home />} />
 
-      <Route path="/about" element={<About />} />
+        <Route path="/about" element={<About />} />
 
-      <Route path="/contact" element={<Contact />} />
+        <Route path="/contact" element={<Contact />} />
 
-      <Route path="/projects" element={<Projects />} />
+        <Route path="/projects" element={<Projects />} />
 
-      <Route path="/projects/:projectId" element={<ProjectDetail />} />
-    </Routes>
+        <Route path="/projects/:projectId" element={<ProjectDetail />} />
+      </Routes>{" "}
+    </div>
   );
 }
 

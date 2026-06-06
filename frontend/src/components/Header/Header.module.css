@@ -30,11 +30,11 @@
   outline: 0;
   transition: all 0.2s ease;
   text-decoration: none;
-  color: black;
+  color: #425466;
 }
 
 .headerLink:hover {
-  background-color: black;
+  background-color: #425466;
   color: white;
 }
 

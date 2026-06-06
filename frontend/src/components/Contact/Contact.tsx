@@ -12,42 +12,61 @@ function Contact() {
 
   return (
     <>
-      <h1>{texts.contact.title}</h1>
-      <p>{texts.contact.text}</p>
-      <div className={styles.contactIcons}>
+      <h1 className={styles.contactTitle}>{texts.contact.title}</h1>
+
+      <p className={styles.contactText}>{texts.contact.firstParagraph}</p>
+
+      <p className={styles.contactText}>{texts.contact.secondParagraph}</p>
+
+      <div className={styles.contactIconsContainer}>
         <a
           href="https://github.com/MrFoxRookie"
           target="_blank"
           rel="noreferrer"
           aria-label="GitHub"
+          className={styles.contactItem}
         >
           <img src={githubIcon} alt="GitHub" className={styles.contactIcon} />
+          <span className={styles.contactIconText}>GitHub</span>
         </a>
+
         <a
           href="https://www.linkedin.com/in/zahid-tejeda-amaro/"
           target="_blank"
           rel="noreferrer"
           aria-label="LinkedIn"
+          className={styles.contactItem}
         >
           <img
             src={linkedinIcon}
             alt="LinkedIn"
             className={styles.contactIcon}
           />
+          <span className={styles.contactIconText}>LinkedIn</span>
         </a>
+
         <a
           href="mailto:zahidtejedaamaro.dev@gmail.com"
-          aria-label="Correo electrónico"
+          aria-label="Email"
+          className={styles.contactItem}
         >
-          <img
-            src={emailIcon}
-            alt="Correo electrónico"
-            className={styles.contactIcon}
-          />
+          <img src={emailIcon} alt="Email" className={styles.contactIcon} />
+          <span className={styles.contactIconText}>Email</span>
         </a>
-        <a href="tel:+529994994048" aria-label="Número telefónico">
-          <img src={phoneIcon} alt="Teléfono" className={styles.contactIcon} />
+
+        <a
+          href="tel:+529994994048"
+          aria-label="Phone number"
+          className={styles.contactItem}
+        >
+          <img src={phoneIcon} alt="Phone" className={styles.contactIcon} />
+          <span className={styles.contactIconText}>Phone</span>
         </a>
+      </div>
+
+      <div className={styles.contactInfo}>
+        <p>📍 Mérida, Yucatán, México</p>
+        <p>🌎{texts.contact.opportunitiesText}</p>
       </div>
     </>
   );

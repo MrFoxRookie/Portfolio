@@ -1,0 +1,6 @@
+.main {
+  max-width: 1800px;
+  /* border: 1px solid red; */
+  margin: auto;
+  padding-inline: clamp(16px, 4vw, 32px);
+}
