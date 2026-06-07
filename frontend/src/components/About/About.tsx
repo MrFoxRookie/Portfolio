@@ -12,7 +12,7 @@ function About() {
     language === "es" ? "/curriculum-es.pdf" : "/curriculum-en.pdf";
 
   return (
-    <div className={styles.about}>
+    <section className={styles.about}>
       <h1 className={styles.aboutTitle}>{texts.about.title}</h1>
       <div className={styles.aboutMainContainer}>
         <div className={styles.aboutTextContainer}>
@@ -30,7 +30,7 @@ function About() {
       <a href={curriculum} download>
         <img src={curriculumIcon} alt="Icono de documento" />
       </a>
-    </div>
+    </section>
   );
 }
 

@@ -1,26 +1,28 @@
 import styles from "./Main.module.css";
-import { Routes, Route } from "react-router-dom";
 import Home from "../Home/Home";
 import About from "../About/About";
 import Contact from "../Contact/Contact";
 import Projects from "../Projects/Projects";
-import ProjectDetail from "../ProjectDetail/ProjectDetail";
 
 function Main() {
   return (
-    <div className={styles.main}>
-      <Routes>
-        <Route path="/" element={<Home />} />
+    <main className={styles.main}>
+      <section id="home">
+        <Home />
+      </section>
 
-        <Route path="/about" element={<About />} />
+      <section id="about">
+        <About />
+      </section>
 
-        <Route path="/contact" element={<Contact />} />
+      <section id="projects">
+        <Projects />
+      </section>
 
-        <Route path="/projects" element={<Projects />} />
-
-        <Route path="/projects/:projectId" element={<ProjectDetail />} />
-      </Routes>{" "}
-    </div>
+      <section id="contact">
+        <Contact />
+      </section>
+    </main>
   );
 }
 

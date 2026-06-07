@@ -1,4 +1,5 @@
 import newsExplorerImage from "../assets/Images/projects/news-explorer.jpeg";
+import tripleEspressoImage from "../assets/Images/projects/triple-espresso.png";
 import aroundTheWorldImage from "../assets/Images/projects/around-the-world.jpeg";
 
 export const en = {
@@ -93,6 +94,17 @@ export const en = {
         "Around the World is a full-stack project built with HTML, CSS, and JavaScript for the frontend, and Node.js, Express, and MongoDB for the backend. The application includes JWT-based authentication and user registration, allowing users to manage their profiles and dynamically create, delete, and interact with cards, creating a platform for sharing content with other users.",
       secondParagraph:
         "The project features secure authentication using JWT, profile management functionalities, dynamic card creation and deletion, and full backend integration with Node.js, Express, and MongoDB. The application is designed to support user interaction through shared content while maintaining a scalable and organized architecture.",
+    },
+    tripleEspresso: {
+      image: tripleEspressoImage,
+      title: "Triple Espresso",
+
+      firstParagraph: `This project showcases a website for the coffee shop "Triple Espresso," designed to present information about the business while also allowing users to make reservations. The website was built using HTML and CSS to create both its structure and visual design, incorporating several features to improve user experience and functionality.`,
+
+      secondParagraph: `The project includes navigation links that allow users to move smoothly between sections of the page, embedded third-party videos using iframes to display recipes that may interest visitors, reservation forms that collect user information for booking purposes, and links to Triple Espresso's social media platforms.`,
+
+      githubLink: "https://github.com/MrFoxRookie/web_project_coffeeshop",
+      liveLink: "https://mrfoxrookie.github.io/web_project_coffeeshop/",
     },
   },
   footer: {
