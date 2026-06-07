@@ -9,7 +9,6 @@
 .aboutMainContainer {
   display: flex;
   gap: 20px;
-  border: 1px solid blue;
 }
 
 .aboutTextContainer {
@@ -19,7 +18,30 @@
   width: 50%;
 }
 
-.aboutPhotoContainer {
+.aboutGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  /* border: 1px solid black; */
+  width: 50%;
+  gap: 20px;
+}
+
+.aboutGridContainer {
+  text-align: center;
+  border: 1px solid black;
+  border-radius: 20px;
+}
+
+.aboutGridImage {
+  width: 100px;
+}
+
+.aboutGridText {
+  font-size: 34px;
+  margin: 0;
+}
+
+/* .aboutPhotoContainer {
   width: 50%;
 }
 
@@ -28,4 +50,4 @@
   object-fit: contain;
   height: 800px;
   border-radius: 20px;
-}
+} */

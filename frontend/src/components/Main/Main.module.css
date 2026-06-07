@@ -1,5 +1,11 @@
+main section {
+  min-height: calc(100vh - 80px); /* Lo que mida el navbar */
+  scroll-snap-align: start;
+  border: 1px solid black;
+}
+
 .main {
-  max-width: 1800px;
+  /* max-width: 1600px; */
   /* border: 1px solid red; */
   margin: auto;
   padding-inline: clamp(16px, 4vw, 32px);
