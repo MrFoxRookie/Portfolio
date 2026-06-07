@@ -1,6 +1,7 @@
 import styles from "../About/About.module.css";
 // import personalImage from "../../assets/Images/about/personal-image.jpeg";
 // import curriculumIcon from "../../assets/Images/icons/curriculum.svg";
+import userIcon from "../../assets/Images/icons/user.svg";
 import cssIcon from "../../assets/Images/tech-stack/css.svg";
 import expressIcon from "../../assets/Images/tech-stack/express.svg";
 import figmaIcon from "../../assets/Images/tech-stack/figma.svg";
@@ -27,6 +28,11 @@ function About() {
       <h1 className={styles.aboutTitle}>{texts.about.title}</h1>
       <div className={styles.aboutMainContainer}>
         <div className={styles.aboutTextContainer}>
+          <img
+            src={userIcon}
+            alt="Icono de persona"
+            className={styles.aboutUserIcon}
+          />
           <p className={styles.aboutText}>{texts.about.firstParagraph}</p>
         </div>
         <div className={styles.aboutGrid}>

@@ -3,11 +3,10 @@
   top: 0;
   background-color: gray;
   z-index: 1000;
-
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 10git px 0;
+  height: 60px;
 }
 
 .navbarLogo {
