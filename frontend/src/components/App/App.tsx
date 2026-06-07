@@ -1,9 +1,10 @@
 // import styles from "./App.module.css"
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { LanguageContext } from "../context/LanguageContext";
 
 import Header from "../Header/Header";
+import Navbar from "../Navbar/Navbar";
 import Main from "../Main/Main";
 import Footer from "../Footer/Footer";
 
@@ -16,6 +17,29 @@ import { Route, Routes } from "react-router-dom";
 
 function App() {
   const [language, setLanguage] = useState<"es" | "en">("es");
+
+  const [activeSection, setActiveSection] = useState("");
+
+  useEffect(() => {
+    const sections = document.querySelectorAll("section");
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            setActiveSection(entry.target.id);
+          }
+        });
+      },
+      {
+        threshold: 0.5,
+      },
+    );
+
+    sections.forEach((section) => observer.observe(section));
+
+    return () => observer.disconnect();
+  }, []);
 
   const texts = language === "es" ? es : en;
 
@@ -30,7 +54,8 @@ function App() {
         language,
       }}
     >
-      <Header handleLanguage={handleLanguage} language={language} />
+      <Header />
+      <Navbar handleLanguage={handleLanguage} activeSection={activeSection} />
       <Routes>
         <Route path="/" element={<Main />} />
         <Route path="/projects/:projectId" element={<ProjectDetail />} />

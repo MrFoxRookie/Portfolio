@@ -7,7 +7,7 @@ import Projects from "../Projects/Projects";
 function Main() {
   return (
     <main className={styles.main}>
-      <section id="home">
+      <section id="homes">
         <Home />
       </section>
 

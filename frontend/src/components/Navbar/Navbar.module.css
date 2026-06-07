@@ -1,0 +1,63 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  background-color: gray;
+  z-index: 1000;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10git px 0;
+}
+
+.navbarLogo {
+  width: 50px;
+  height: 50px;
+}
+
+.navbarClickeables {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.navbarList {
+  display: flex;
+  list-style-type: none;
+  gap: 40px;
+  font-size: 24px;
+}
+
+.navbarLink {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #000;
+  border-radius: 9999px;
+  padding: 0.625rem 1.5rem;
+  text-align: center;
+  transition: all 0.2s ease;
+  text-decoration: none;
+  color: #425466;
+}
+
+.navbarLink:hover {
+  background-color: #425466;
+  color: white;
+}
+
+.navbarLinkActive {
+  color: #4fb3bf;
+}
+
+.languageButton {
+  border-radius: 20px;
+  cursor: pointer;
+  background-color: transparent;
+  border: none;
+}
+
+.languageImage {
+  width: 40px;
+  height: 40px;
+}

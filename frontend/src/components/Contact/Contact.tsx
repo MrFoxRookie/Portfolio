@@ -11,7 +11,7 @@ function Contact() {
   const { texts } = useContext(LanguageContext);
 
   return (
-    <>
+    <div className={styles.contact}>
       <h1 className={styles.contactTitle}>{texts.contact.title}</h1>
 
       <p className={styles.contactText}>{texts.contact.firstParagraph}</p>
@@ -68,7 +68,7 @@ function Contact() {
         <p>📍 Mérida, Yucatán, México</p>
         <p>🌎{texts.contact.opportunitiesText}</p>
       </div>
-    </>
+    </div>
   );
 }
 
