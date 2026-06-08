@@ -7,9 +7,9 @@ import Projects from "../Projects/Projects";
 function Main() {
   return (
     <main className={styles.main}>
-      <section id="homes">
+      {/* <section id="homes">
         <Home />
-      </section>
+      </section> */}
 
       <section id="about">
         <About />

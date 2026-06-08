@@ -1,6 +1,6 @@
 import { useEffect, useRef } from "react";
 import styles from "./Header.module.css";
-import backgroundImage from "../../assets/Images/main/background.png";
+import backgroundImage from "../../assets/Images/background/header.png";
 
 type Point = {
   x: number;
@@ -191,7 +191,6 @@ function Header() {
 
   return (
     <header
-      id="home"
       ref={headerRef}
       className={styles.header}
       style={{
@@ -199,9 +198,8 @@ function Header() {
       }}
     >
       <canvas ref={canvasRef} className={styles.canvas} />
-      <h1 className={styles.title}>
-        Connect <span>Three</span>
-      </h1>
+      <h1 className={styles.title}>Zahid Tejeda Amaro</h1>
+      <h2 className={styles.subtitle}> Desarrollador Web Full Stack</h2>
     </header>
   );
 }

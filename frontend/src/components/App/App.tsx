@@ -1,4 +1,4 @@
-// import styles from "./App.module.css"
+import styles from "./App.module.css";
 
 import { useState, useEffect } from "react";
 import { LanguageContext } from "../context/LanguageContext";
@@ -54,12 +54,38 @@ function App() {
         language,
       }}
     >
-      <Header />
-      <Navbar handleLanguage={handleLanguage} activeSection={activeSection} />
-      <Routes>
-        <Route path="/" element={<Main />} />
-        <Route path="/projects/:projectId" element={<ProjectDetail />} />
-      </Routes>
+      <section className={styles.appBackground}>
+        <Routes>
+          <Route
+            path="/"
+            element={
+              <>
+                <section id="home">
+                  <Header />
+                </section>
+                <Navbar
+                  handleLanguage={handleLanguage}
+                  activeSection={activeSection}
+                />
+                <Main />
+              </>
+            }
+          />
+
+          <Route
+            path="/projects/:projectId"
+            element={
+              <>
+                <Navbar
+                  handleLanguage={handleLanguage}
+                  activeSection={activeSection}
+                />
+                <ProjectDetail />
+              </>
+            }
+          />
+        </Routes>
+      </section>
       <Footer />
     </LanguageContext.Provider>
   );

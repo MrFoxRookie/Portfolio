@@ -1,7 +1,6 @@
-main section {
+section {
   min-height: calc(100vh - 50px); /* Lo que mida el navbar */
   scroll-snap-align: start;
-  border: 1px solid black;
 }
 
 .main {
