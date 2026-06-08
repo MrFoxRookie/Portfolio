@@ -4,3 +4,8 @@ body {
   margin: 0;
   color: white;
 }
+
+section {
+  min-height: calc(100vh - 50px); /* Lo que mida el navbar */
+  scroll-snap-align: start;
+}

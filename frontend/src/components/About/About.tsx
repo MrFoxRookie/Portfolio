@@ -36,97 +36,97 @@ function About() {
           <p className={styles.aboutText}>{texts.about.firstParagraph}</p>
         </div>
         <div className={styles.aboutGrid}>
-          <div className={styles.aboutGridContainer}>
+          <div className={styles.aboutGridCell}>
             <img
-              className={styles.aboutGridImage}
+              className={styles.aboutGridIcon}
               src={htmlIcon}
               alt="Icono de HTML"
             />
             <p className={styles.aboutGridText}>HTML</p>
           </div>
 
-          <div className={styles.aboutGridContainer}>
+          <div className={styles.aboutGridCell}>
             <img
-              className={styles.aboutGridImage}
+              className={styles.aboutGridIcon}
               src={cssIcon}
               alt="Icono de CSS"
             />
             <p className={styles.aboutGridText}>CSS</p>
           </div>
 
-          <div className={styles.aboutGridContainer}>
+          <div className={styles.aboutGridCell}>
             <img
-              className={styles.aboutGridImage}
+              className={styles.aboutGridIcon}
               src={javascriptIcon}
               alt="Icono de JavaScript"
             />
             <p className={styles.aboutGridText}>JavaScript</p>
           </div>
 
-          <div className={styles.aboutGridContainer}>
+          <div className={styles.aboutGridCell}>
             <img
-              className={styles.aboutGridImage}
+              className={styles.aboutGridIcon}
               src={reactIcon}
               alt="Icono de React"
             />
             <p className={styles.aboutGridText}>React</p>
           </div>
 
-          <div className={styles.aboutGridContainer}>
+          <div className={styles.aboutGridCell}>
             <img
-              className={styles.aboutGridImage}
+              className={styles.aboutGridIcon}
               src={viteIcon}
               alt="Icono de Vite"
             />
             <p className={styles.aboutGridText}>Vite</p>
           </div>
 
-          <div className={styles.aboutGridContainer}>
+          <div className={styles.aboutGridCell}>
             <img
-              className={styles.aboutGridImage}
+              className={styles.aboutGridIcon}
               src={nodejsIcon}
               alt="Icono de Node.js"
             />
             <p className={styles.aboutGridText}>Node.js</p>
           </div>
 
-          <div className={styles.aboutGridContainer}>
+          <div className={styles.aboutGridCell}>
             <img
-              className={styles.aboutGridImage}
+              className={styles.aboutGridIcon}
               src={expressIcon}
               alt="Icono de Express"
             />
             <p className={styles.aboutGridText}>Express</p>
           </div>
 
-          <div className={styles.aboutGridContainer}>
+          <div className={styles.aboutGridCell}>
             <img
-              className={styles.aboutGridImage}
+              className={styles.aboutGridIcon}
               src={mongodbIcon}
               alt="Icono de MongoDB"
             />
             <p className={styles.aboutGridText}>MongoDB</p>
           </div>
 
-          <div className={styles.aboutGridContainer}>
+          <div className={styles.aboutGridCell}>
             <img
-              className={styles.aboutGridImage}
+              className={styles.aboutGridIcon}
               src={gitIcon}
               alt="Icono de Git"
             />
             <p className={styles.aboutGridText}>Git</p>
           </div>
-          <div className={styles.aboutGridContainer}>
+          <div className={styles.aboutGridCell}>
             <img
-              className={styles.aboutGridImage}
+              className={styles.aboutGridIcon}
               src={figmaIcon}
               alt="Icono de Figma"
             />
             <p className={styles.aboutGridText}>Figma</p>
           </div>
-          <div className={styles.aboutGridContainer}>
+          <div className={styles.aboutGridCell}>
             <img
-              className={styles.aboutGridImage}
+              className={styles.aboutGridIcon}
               src={mysqlIcon}
               alt="Icono de MySQL"
             />
