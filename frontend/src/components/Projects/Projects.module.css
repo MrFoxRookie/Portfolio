@@ -1,31 +1,60 @@
 .projects {
+  max-width: 1400px;
+  display: flex;
   margin: auto;
-  width: 100%;
+  align-items: center;
+  flex-direction: column;
+}
+
+.projecsTitle {
+  margin: auto;
 }
 
 .projectsGrid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 10px;
+  gap: 30px;
   margin: 0 auto;
 }
 
-.projectContainer {
+.projectCell {
   display: flex;
   flex-direction: column;
 }
 
 .projectImageContainer {
-  height: 500px;
   position: relative;
-  overflow: hidden;
+
   border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid white;
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.projectImageContainer:hover {
+  transform: scale(1.03);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+  border: 2px solid transparent;
+  background:
+    linear-gradient(#111, #111) padding-box,
+    linear-gradient(45deg, #ff0080, #00d4ff, #00ff88, #ffd500) border-box;
 }
 
 .projectImage {
-  width: 100%;
-  height: 100%;
   display: block;
+
+  width: 100%;
+  height: 300px;
+
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+.projectImageLink {
+  display: none;
 }
 
 .projectTitle {
@@ -35,14 +64,15 @@
 }
 
 .projectText {
-  font-size: 30px;
+  font-size: 28px;
+  text-align: center;
   margin: 0 0 20px;
 }
 
 .projectKeywordsContainer {
   margin-top: auto;
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: wrap-reverse;
   gap: 10px;
 }
 
@@ -50,7 +80,6 @@
 .projectKeyword {
   --color: #0077ff;
 
-  font-family: inherit;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -63,6 +92,7 @@
   overflow: hidden;
   cursor: pointer;
   font-size: 17px;
+  font-weight: 600;
 
   color: var(--color);
   border: 2px solid var(--color);

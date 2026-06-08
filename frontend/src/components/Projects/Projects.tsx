@@ -11,8 +11,11 @@ function Projects() {
 
   return (
     <div className={styles.projects}>
+      <h1 className={styles.projectsTitle}>
+        {language === "es" ? "Proyectos" : "Projects"}
+      </h1>
       <div className={styles.projectsGrid}>
-        <div className={styles.projectContainer}>
+        <div className={styles.projectCell}>
           <Link to="/projects/news-explorer">
             <div className={styles.projectImageContainer}>
               <img src={newsExplorer} alt="" className={styles.projectImage} />
@@ -35,7 +38,7 @@ function Projects() {
             ))}
           </div>
         </div>
-        <div className={styles.projectContainer}>
+        <div className={styles.projectCell}>
           <Link to="/projects/around-the-world">
             <div className={styles.projectImageContainer}>
               <img
@@ -63,7 +66,7 @@ function Projects() {
             ))}
           </div>
         </div>
-        <div className={styles.projectContainer}>
+        <div className={styles.projectCell}>
           <Link to="/projects/triple-espresso">
             <div className={styles.projectImageContainer}>
               <img

@@ -9,3 +9,8 @@ section {
   min-height: calc(100vh - 50px); /* Lo que mida el navbar */
   scroll-snap-align: start;
 }
+
+h1 {
+  font-size: 48px;
+  margin: 50px 0;
+}
