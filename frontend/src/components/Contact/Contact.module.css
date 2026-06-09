@@ -1,11 +1,16 @@
+.contact {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
 .contactTitle {
   font-size: 64px;
-  color: #1f2937;
 }
 
 .contactText {
-  font-size: 38px;
-  color: #425466;
+  font-size: 28px;
+  margin: 0 0 50px;
 }
 
 .contactIconsContainer {
@@ -26,7 +31,6 @@
   gap: 20px;
 
   text-decoration: none;
-  color: inherit;
 
   background-color: #e6ddd1;
   border: 1px solid #d2c5b5;
@@ -60,7 +64,6 @@
 
 .contactInfo {
   font-size: 32px;
-  color: #1f2937;
   display: flex;
   margin-top: 40px;
   justify-content: space-evenly;

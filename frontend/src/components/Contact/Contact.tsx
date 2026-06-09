@@ -12,11 +12,11 @@ function Contact() {
 
   return (
     <div className={styles.contact}>
-      <h1 className={styles.contactTitle}>{texts.contact.title}</h1>
+      <h2 className={styles.contactTitle}>{texts.contact.title}</h2>
 
       <p className={styles.contactText}>{texts.contact.firstParagraph}</p>
 
-      <p className={styles.contactText}>{texts.contact.secondParagraph}</p>
+      {/* <p className={styles.contactText}>{texts.contact.secondParagraph}</p> */}
 
       <div className={styles.contactIconsContainer}>
         <a
@@ -64,10 +64,10 @@ function Contact() {
         </a>
       </div>
 
-      <div className={styles.contactInfo}>
+      {/* <div className={styles.contactInfo}>
         <p>📍 Mérida, Yucatán, México</p>
         <p>🌎{texts.contact.opportunitiesText}</p>
-      </div>
+      </div> */}
     </div>
   );
 }

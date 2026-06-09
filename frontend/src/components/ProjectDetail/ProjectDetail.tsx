@@ -3,7 +3,7 @@ import githubIcon from "../../assets/Images/icons/github.svg";
 import liveIcon from "../../assets/Images/icons/live.svg";
 
 import { useParams } from "react-router-dom";
-import { useContext } from "react";
+import { useContext, useEffect } from "react";
 import { LanguageContext } from "../context/LanguageContext";
 
 const projectSlugMap: any = {
@@ -13,6 +13,14 @@ const projectSlugMap: any = {
 };
 
 function ProjectDetail() {
+  useEffect(() => {
+    window.scrollTo({
+      top: 0,
+      left: 0,
+      behavior: "instant",
+    });
+  }, []);
+
   const { projectId } = useParams();
   const { texts, language } = useContext(LanguageContext);
 
@@ -32,7 +40,7 @@ function ProjectDetail() {
       </Link> */}
         <img className={styles.projectImage} src={information.image} alt="" />
         <div className={styles.projectInformationContainer}>
-          <h1 className={styles.projectTitle}>{information.title}</h1>
+          <h2 className={styles.projectTitle}>{information.title}</h2>
           <p className={styles.projectText}>
             {information.firstParagraph}
           </p>{" "}

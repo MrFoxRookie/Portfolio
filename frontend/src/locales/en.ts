@@ -41,8 +41,6 @@ export const en = {
         image: "../../assets/images/projects/news-explorer.jpeg",
         text: `News Explorer App is a news search application that provides access to a wide variety of news sources and information channels. Ideal for those who enjoy staying informed through different media outlets and perspectives from around the world.`,
         keywords: [
-          "HTML",
-          "CSS",
           "React",
           "Node.js",
           "Express",
@@ -54,15 +52,7 @@ export const en = {
       },
       aroundTheWorld: {
         text: `Interactive social media-style platform. Around the World is an intuitive space that allows users to share and discover some of the world’s most iconic and fascinating places.`,
-        keywords: [
-          "HTML",
-          "CSS",
-          "React",
-          "Node.js",
-          "Express",
-          "MongoDB",
-          "BEM",
-        ],
+        keywords: ["React", "Node.js", "Express", "MongoDB", "BEM", "REST API"],
       },
       tripleEspresso: {
         text: `Static website for a coffee business. Triple Espresso is a cozy space that I used as practice to apply positioning techniques and color harmonization principles, giving the page a vibrant and visually appealing design for users.`,
@@ -71,8 +61,8 @@ export const en = {
           "CSS",
           "Responsive Design",
           "Flexbox",
-          "CSS Grid",
           "Figma",
+          "BEM",
         ],
       },
     },

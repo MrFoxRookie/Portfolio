@@ -73,7 +73,7 @@ function App() {
           />
 
           <Route
-            path="/projects/:projectId"
+            path="/:projectId"
             element={
               <>
                 <Navbar

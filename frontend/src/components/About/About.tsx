@@ -25,7 +25,7 @@ function About() {
 
   return (
     <div className={styles.about}>
-      <h1 className={styles.aboutTitle}>{texts.about.title}</h1>
+      <h2 className={styles.aboutTitle}>{texts.about.title}</h2>
       <div className={styles.aboutMainContainer}>
         <div className={styles.aboutTextContainer}>
           <img

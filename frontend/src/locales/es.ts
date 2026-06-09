@@ -41,8 +41,6 @@ export const es = {
               aquellos que les gusta mantenerse informados a través de distintos
               medios alrededor del mundo.`,
         keywords: [
-          "HTML",
-          "CSS",
           "React",
           "Node.js",
           "Express",
@@ -54,15 +52,7 @@ export const es = {
       },
       aroundTheWorld: {
         text: `Plataforma interactiva tipo red social. Around the World es un espacio intuitivo que permite a los usuarios compartir y descubrir algunos de los lugares más emblemáticos y fascinantes alrededor del mundo.`,
-        keywords: [
-          "HTML",
-          "CSS",
-          "React",
-          "Node.js",
-          "Express",
-          "MongoDB",
-          "BEM",
-        ],
+        keywords: ["React", "Node.js", "Express", "MongoDB", "BEM", "REST API"],
       },
       tripleEspresso: {
         text: `Página estática para un negocio de café. Triple Espresso es un espacio hogareño que utilicé como práctica para aplicar conocimientos de posicionamiento y armonización de colores, otorgando a la página un diseño vibrante y agradable a la vista del usuario.`,
@@ -71,8 +61,8 @@ export const es = {
           "CSS",
           "Diseño Responsivo",
           "Flexbox",
-          "CSS Grid",
           "Figma",
+          "BEM",
         ],
       },
     },
