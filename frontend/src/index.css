@@ -13,7 +13,8 @@ section {
   min-height: calc(100vh - 60px); /* Lo que mida el navbar */
   scroll-snap-align: start;
   scroll-margin-top: 50px; /* "Cuando hagas scroll hacia este elemento, deja 50px extra arriba."*/
-  border: 1px solid red;
+  /* border: 1px solid black; */
+  display: flow-root;
 }
 
 h2 {

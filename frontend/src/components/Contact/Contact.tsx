@@ -1,24 +1,132 @@
 import styles from "./Contact.module.css";
 import { LanguageContext } from "../context/LanguageContext";
 import { useContext } from "react";
-
+import { useRef } from "react";
+import emailjs from "@emailjs/browser";
 import githubIcon from "../../assets/Images/icons/github.svg";
 import linkedinIcon from "../../assets/Images/icons/linkedin.svg";
-import phoneIcon from "../../assets/Images/icons/phone.svg";
-import emailIcon from "../../assets/Images/icons/email.svg";
+import cvIcon from "../../assets/Images/icons/curriculum.svg";
+import locationIcon from "../../assets/Images/icons/location.svg";
+
+// import githubIcon from "../../assets/Images/icons/github.svg";
+// import linkedinIcon from "../../assets/Images/icons/linkedin.svg";
+// import phoneIcon from "../../assets/Images/icons/phone.svg";
+// import emailIcon from "../../assets/Images/icons/email.svg";
 
 function Contact() {
-  const { texts } = useContext(LanguageContext);
+  const { texts, language } = useContext(LanguageContext);
+
+  const curriculum =
+    language === "es" ? "/curriculum-es.pdf" : "/curriculum-en.pdf";
+
+  const form = useRef(null);
+
+  const sendEmail = (e: React.FormEvent<HTMLFormElement>) => {
+    e.preventDefault();
+
+    if (form.current === null) return;
+
+    emailjs
+      .sendForm("swoa?2s?_wqSsa2po29s?", "template_eqke9gc", form.current, {
+        publicKey: "F2LtC9UADlokwTS8t",
+      })
+      .then(
+        () => {
+          console.log("SUCCESS!");
+        },
+        (error) => {
+          console.log("FAILED...", error.text);
+        },
+      );
+  };
 
   return (
     <div className={styles.contact}>
       <h2 className={styles.contactTitle}>{texts.contact.title}</h2>
 
       <p className={styles.contactText}>{texts.contact.firstParagraph}</p>
+      <div className={styles.contactMainContainer}>
+        <form ref={form} onSubmit={sendEmail} className={styles.contactForm}>
+          <input
+            type="text"
+            name="name"
+            placeholder={language === "es" ? "Nombre" : "Name"}
+            className={styles.contactInput}
+          />
+
+          <input
+            type="email"
+            name="email"
+            placeholder="Email"
+            className={styles.contactInput}
+          />
+
+          <textarea
+            name="message"
+            placeholder={language === "es" ? "Mensaje" : "Message"}
+            className={`${styles.contactInput} ${styles.contactTextarea}`}
+          />
+
+          <button type="submit" className={styles.contactButton}>
+            {language === "es" ? "Enviar" : "Send"}
+          </button>
+        </form>{" "}
+        <div className={styles.contactIconsContainer}>
+          <div className={styles.contacIconContainer}>
+            <img
+              className={styles.contactIcon}
+              src={locationIcon}
+              alt="Icono de locación"
+            />
+            <p className={styles.contactLocationText}>
+              {language === "es" ? "Mérida, Yucatán" : "Merida, Yucatan"}
+            </p>
+          </div>
+          <div className={styles.contacIconContainer}>
+            <a href={curriculum} download>
+              <img
+                className={styles.contactIcon}
+                src={cvIcon}
+                alt="Icono de documento"
+              />
+            </a>
+          </div>
+          <div className={styles.contacIconContainer}>
+            <a
+              href="https://www.linkedin.com/in/zahid-tejeda-amaro/"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="LinkedIn"
+              className={styles.contactIconLink}
+            >
+              <img
+                className={styles.contactIcon}
+                src={linkedinIcon}
+                alt="Icono de Linkedin"
+              />
+            </a>
+          </div>
+          <div className={styles.contacIconContainer}>
+            <a
+              href="https://github.com/MrFoxRookie"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="GitHub"
+              className={styles.contactIconLink}
+            >
+              <img
+                className={styles.contactIcon}
+                src={githubIcon}
+                alt="Icono de Github"
+              />
+            </a>
+          </div>{" "}
+        </div>
+      </div>
 
       {/* <p className={styles.contactText}>{texts.contact.secondParagraph}</p> */}
 
-      <div className={styles.contactIconsContainer}>
+      {/* <div className={styles.contactIconsContainer}>
         <a
           href="https://github.com/MrFoxRookie"
           target="_blank"
@@ -62,11 +170,6 @@ function Contact() {
           <img src={phoneIcon} alt="Phone" className={styles.contactIcon} />
           <span className={styles.contactIconText}>Phone</span>
         </a>
-      </div>
-
-      {/* <div className={styles.contactInfo}>
-        <p>📍 Mérida, Yucatán, México</p>
-        <p>🌎{texts.contact.opportunitiesText}</p>
       </div> */}
     </div>
   );

@@ -5,7 +5,6 @@
 }
 
 .contactTitle {
-  font-size: 64px;
 }
 
 .contactText {
@@ -13,7 +12,7 @@
   margin: 0 0 50px;
 }
 
-.contactIconsContainer {
+/* .contactIconsContainer {
   display: flex;
   gap: 40px;
   justify-content: space-evenly;
@@ -68,4 +67,63 @@
   margin-top: 40px;
   justify-content: space-evenly;
   font-weight: 600;
+} */
+
+.contactMainContainer {
+  display: flex;
+  gap: 50px;
+  /* border: 1px solid red; */
+}
+
+.contactForm {
+  display: flex;
+  flex-direction: column;
+  width: 500px;
+  max-width: 100%;
+  gap: 20px;
+}
+
+.contactInput {
+  border-radius: 10px;
+  height: 60px;
+  border: 1px solid white;
+  font-size: 28px;
+  background-color: inherit;
+  color: white;
+}
+
+.contactTextarea {
+  height: 240px;
+  color: white;
+}
+
+.contactButton {
+  height: 60px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.contactIconsContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  gap: 40px;
+}
+
+.contacIconContainer {
+  display: flex;
+  gap: 20px;
+}
+
+.contactIconLink {
+}
+
+.contactIcon {
+  width: 60px;
+}
+
+.contactLocationText {
+  font-size: 28px;
+  margin: 0;
+  align-self: center;
 }

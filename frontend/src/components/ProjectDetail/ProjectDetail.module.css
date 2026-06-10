@@ -1,5 +1,9 @@
 .projectDetail {
   padding-top: 50px;
+  max-width: 1420px;
+  display: flex;
+  justify-content: center;
+  margin: auto;
 }
 
 .projectDetailContainer {
@@ -9,8 +13,8 @@
   margin: 0 auto;
 }
 
-.projectReturn {
-}
+/* .projectReturn {
+} */
 
 .projectImage {
   border-radius: 20px;
