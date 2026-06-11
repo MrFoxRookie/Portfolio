@@ -7,10 +7,10 @@ import githubIcon from "../../assets/Images/icons/github.svg";
 import linkedinIcon from "../../assets/Images/icons/linkedin.svg";
 import cvIcon from "../../assets/Images/icons/curriculum.svg";
 import locationIcon from "../../assets/Images/icons/location.svg";
+import phoneIcon from "../../assets/Images/icons/phone.svg";
 
 // import githubIcon from "../../assets/Images/icons/github.svg";
 // import linkedinIcon from "../../assets/Images/icons/linkedin.svg";
-// import phoneIcon from "../../assets/Images/icons/phone.svg";
 // import emailIcon from "../../assets/Images/icons/email.svg";
 
 function Contact() {
@@ -72,47 +72,45 @@ function Contact() {
           </button>
         </form>{" "}
         <div className={styles.contactIconsContainer}>
-          <div className={styles.contacIconContainer}>
+          <div className={styles.contactIconContainer}>
             <img
               className={styles.contactIcon}
               src={locationIcon}
               alt="Icono de locación"
             />
-            <p className={styles.contactLocationText}>
-              {language === "es" ? "Mérida, Yucatán" : "Merida, Yucatan"}
+            <p className={styles.contactIconText}>
+              {texts.contact.locationText}
             </p>
           </div>
-          <div className={styles.contacIconContainer}>
-            <a href={curriculum} download>
-              <img
-                className={styles.contactIcon}
-                src={cvIcon}
-                alt="Icono de documento"
-              />
-            </a>
-          </div>
-          <div className={styles.contacIconContainer}>
+          <a className={styles.contactIconContainer} href="tel:+529991234567">
+            <img
+              src={phoneIcon}
+              alt="Phone icon"
+              className={styles.contactIcon}
+            />
+            <p className={styles.contactIconText}>+52 999 123 4567</p>
+          </a>
+          <div className={styles.contactLine}></div>
+          <div className={styles.contactSocialIcons}>
             <a
               href="https://www.linkedin.com/in/zahid-tejeda-amaro/"
               target="_blank"
               rel="noreferrer"
               aria-label="LinkedIn"
-              className={styles.contactIconLink}
+              className={styles.contactSocialContainer}
             >
               <img
                 className={styles.contactIcon}
                 src={linkedinIcon}
                 alt="Icono de Linkedin"
               />
-            </a>
-          </div>
-          <div className={styles.contacIconContainer}>
+            </a>{" "}
             <a
               href="https://github.com/MrFoxRookie"
               target="_blank"
               rel="noreferrer"
               aria-label="GitHub"
-              className={styles.contactIconLink}
+              className={styles.contactSocialContainer}
             >
               <img
                 className={styles.contactIcon}
@@ -120,7 +118,19 @@ function Contact() {
                 alt="Icono de Github"
               />
             </a>
-          </div>{" "}
+            <a
+              href={curriculum}
+              download
+              className={styles.contactSocialContainer}
+            >
+              {" "}
+              <img
+                className={styles.contactIcon}
+                src={cvIcon}
+                alt="Icono de documento"
+              />{" "}
+            </a>
+          </div>
         </div>
       </div>
 

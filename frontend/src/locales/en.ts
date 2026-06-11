@@ -3,30 +3,32 @@ import tripleEspressoImage from "../assets/Images/projects/triple-espresso.png";
 import aroundTheWorldImage from "../assets/Images/projects/around-the-world.jpeg";
 
 export const en = {
-  header: {
-    navbar: {
-      home: "Home",
-      about: "About",
-      contact: "Contact",
-      projects: "Projects",
-    },
+  header: { subtitle: "Full-Stack Web Developer" },
+  navbar: {
+    home: "Home",
+    about: "About",
+    contact: "Contact",
+    projects: "Projects",
   },
-  home: {
-    profession: "Full Stack Web Developer",
-    title: "Hi, I'm Zahid. I design and build modern web applications.",
-    firstSubtitle:
-      "I'm a full-stack web developer from Mexico, currently based in Mérida, Yucatán. I'm passionate about transforming ideas into real and functional applications.",
-    secondSubtitle:
-      "If you're a business looking to improve your digital presence or a recruiter interested in my profile, I'd be more than happy to connect with you.",
-    firstContactText: "I Need a Website",
-    secondContactText: "I'm Looking to Hire",
-  },
+
+  // home: {
+  //   profession: "Full Stack Web Developer",
+  //   title: "Hi, I'm Zahid. I design and build modern web applications.",
+  //   firstSubtitle:
+  //     "I'm a full-stack web developer from Mexico, currently based in Mérida, Yucatán. I'm passionate about transforming ideas into real and functional applications.",
+  //   secondSubtitle:
+  //     "If you're a business looking to improve your digital presence or a recruiter interested in my profile, I'd be more than happy to connect with you.",
+  //   firstContactText: "I Need a Website",
+  //   secondContactText: "I'm Looking to Hire",
+  // },
   about: {
     title: "About Me",
 
-    firstParagraph: `With my Tech Stack focused on both frontend and backend development, I am someone who enjoys challenges, as they not only test my abilities but also push me to innovate and create code that not only provides efficient solutions, but also delivers experiences that meet users' needs.`,
+    firstParagraph: `I enjoy challenges and technology. I consider myself a detail-oriented person, which allows me to create innovative solutions that put my skills to the test.
 
-    secondParagraph: `Thanks to my experience as a merchant, I consider myself a responsible and observant person when it comes to understanding users' needs, which motivates me to continue learning and developing solutions that reflect my skills and commitment in every project I participate in.`,
+Thanks to my experience in commerce, I also have customer service skills, which I consider help me identify their needs and develop solutions tailored to them.`,
+
+    // secondParagraph: `Thanks to my experience as a merchant, I consider myself a responsible and observant person when it comes to understanding users' needs, which motivates me to continue learning and developing solutions that reflect my skills and commitment in every project I participate in.`,
   },
   contact: {
     title: "Contact",
@@ -34,6 +36,7 @@ export const en = {
   I'm open to new opportunities.`,
     secondParagraph: "Let's create something together!",
     opportunitiesText: "Open to new opportunities",
+    locationText: "Merida, Yucatan",
   },
   projects: {
     grid: {

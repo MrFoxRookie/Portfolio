@@ -1,43 +1,41 @@
 .navbar {
   position: sticky;
   top: 0;
-  background-color: gray;
+  background-color: #7c3aed;
   z-index: 1000;
   display: flex;
-  justify-content: space-between;
-  align-items: center;
+  justify-content: right;
+
   height: 60px;
 }
 
-.navbarLogo {
+/* .navbarLogo {
   width: 50px;
   height: 50px;
-}
-
-.navbarClickeables {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
+} */
 
 .navbarList {
   display: flex;
+  justify-content: right;
+  align-items: center;
   list-style-type: none;
-  gap: 40px;
-  font-size: 24px;
+  gap: 30px;
+  font-size: 28px;
+  color: white;
+}
+
+.navbarItem {
+  align-self: center;
 }
 
 .navbarLink {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  border: 2px solid #000;
-  border-radius: 9999px;
-  padding: 0.625rem 1.5rem;
+
   text-align: center;
   transition: all 0.2s ease;
   text-decoration: none;
-  color: #425466;
 }
 
 .navbarLink:hover {
@@ -49,14 +47,92 @@
   color: #4fb3bf;
 }
 
-.languageButton {
+.navbarLanguageButton {
   border-radius: 20px;
   cursor: pointer;
   background-color: transparent;
   border: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 30px 0;
 }
 
-.languageImage {
+.navbarFlag {
   width: 40px;
   height: 40px;
+}
+
+.navbarMenuButton {
+  display: none;
+}
+
+.mobileMenu {
+  display: none;
+}
+@media screen and (max-width: 750px) {
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .navbarList {
+    display: none;
+  }
+
+  .navbarLanguageButton {
+    margin-left: 10px;
+  }
+
+  .navbarMenuButton {
+    display: block;
+    background-color: transparent;
+    border: none;
+    margin-right: 10px;
+    cursor: pointer;
+  }
+
+  .mobileMenu {
+    display: none;
+  }
+
+  .mobileMenuOpen {
+    position: absolute;
+    top: 100%;
+    left: 0;
+
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+
+    background-color: black;
+
+    padding: 30px 0;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+
+    z-index: 1000;
+  }
+
+  .mobileMenuLink {
+    color: white;
+    text-decoration: none;
+    font-size: 28px;
+    font-weight: 600;
+  }
+
+  .mobileMenuLink:hover {
+    color: #7c3aed;
+  }
+}
+
+@media screen and (max-width: 500px) {
+  .mobileMenuLink {
+    font-size: 20px;
+  }
 }

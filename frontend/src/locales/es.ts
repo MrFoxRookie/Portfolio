@@ -3,27 +3,28 @@ import aroundTheWorldImage from "../assets/Images/projects/around-the-world.jpeg
 import tripleEspressoImage from "../assets/Images/projects/triple-espresso.png";
 
 export const es = {
-  header: {
-    navbar: {
-      home: "Inicio",
-      about: "Acerca de mí",
-      contact: "Contacto",
-      projects: "Proyectos",
-    },
+  header: { subtitle: "Desarrollador Web Full Stack" },
+  navbar: {
+    home: "Inicio",
+    about: "Acerca de mí",
+    contact: "Contacto",
+    projects: "Proyectos",
   },
-  home: {
-    profession: "Desarrollador Web Full Stack",
-    title: "Hola, soy Zahid. Diseño y construyo aplicaciones web modernas",
-    firstSubtitle:
-      "Soy un desarrollador web full-stack de Mexico, actualmente residiendo en Mérida, Yucatán. Me apasiona transformar ideas en aplicaciones reales y funcionales.",
-    secondSubtitle:
-      "Si eres un negocio buscando mejorar tu presencia digital o un reclutador interesado en mi perfil, estaré mas que encantado de conectar contigo.",
-    firstContactText: "Quiero un sitio web",
-    secondContactText: "Busco contratar",
-  },
+
+  // home: {
+  //   profession: "Desarrollador Web Full Stack",
+  //   title: "Hola, soy Zahid. Diseño y construyo aplicaciones web modernas",
+  //   firstSubtitle:
+  //     "Soy un desarrollador web full-stack de Mexico, actualmente residiendo en Mérida, Yucatán. Me apasiona transformar ideas en aplicaciones reales y funcionales.",
+  //   secondSubtitle:
+  //     "Si eres un negocio buscando mejorar tu presencia digital o un reclutador interesado en mi perfil, estaré mas que encantado de conectar contigo.",
+  //   firstContactText: "Quiero un sitio web",
+  //   secondContactText: "Busco contratar",
+  // },
   about: {
     title: "Acerca de mí",
-    firstParagraph: `Apasionado por la tecnología, soy un desarrollador web full-stack comprometido con crear aplicaciones que generen experiencias agradables para las personas. Considero que la clave de un gran sitio web está en comprender las necesidades de quienes lo utilizan, filosofía que me impulsa a desarrollar experiencias digitales intuitivas, funcionales y memorables`,
+    firstParagraph: `Me encantan los retos y la tecnología. Me considero una persona que presta especial atención a los detalles, lo que me permite crear soluciones innovadoras que ponen a prueba mis habilidades.
+Gracias a mi experiencia como comerciante, también cuento con habilidades en atención al cliente, lo que me ayuda a identificar sus necesidades y desarrollar soluciones acordes a ellas..`,
     secondParagraph: ``,
   },
   contact: {
@@ -32,6 +33,7 @@ export const es = {
   Estoy abierto a nuevas oportunidades.`,
     secondParagraph: "Construyamos algo juntos!",
     opportunitiesText: "Abierto a nuevas oportunidades",
+    locationText: "Mérida, Yucatán",
   },
   projects: {
     grid: {

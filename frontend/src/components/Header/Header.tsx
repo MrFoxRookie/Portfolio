@@ -1,6 +1,8 @@
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import styles from "./Header.module.css";
 import backgroundImage from "../../assets/Images/background/header.png";
+import { es } from "../../locales/es";
+import { en } from "../../locales/en";
 
 type Point = {
   x: number;
@@ -189,6 +191,20 @@ function Header() {
     };
   }, []);
 
+  const texts = { es, en };
+
+  type Lang = "es" | "en";
+
+  const [lang, setLang] = useState<Lang>("es");
+
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setLang((prev) => (prev === "es" ? "en" : "es"));
+    }, 3500);
+
+    return () => clearInterval(interval);
+  }, []);
+
   return (
     <header
       ref={headerRef}
@@ -198,8 +214,15 @@ function Header() {
       }}
     >
       <canvas ref={canvasRef} className={styles.canvas} />
-      <h1 className={styles.title}>Zahid Tejeda Amaro</h1>
-      <h2 className={styles.subtitle}> Desarrollador Web Full Stack</h2>
+      <div className={styles.textContainer}>
+        <h1 className={styles.title}>Zahid Tejeda Amaro</h1>
+        <h2 key={lang} className={styles.subtitle}>
+          {texts[lang].header.subtitle}
+        </h2>
+      </div>
+      <a href="#about" className={styles.start}>
+        Empecemos
+      </a>
     </header>
   );
 }
