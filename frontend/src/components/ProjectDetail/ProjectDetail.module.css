@@ -1,53 +1,51 @@
 .projectDetail {
-  padding-top: 50px;
-  max-width: 1420px;
-  display: flex;
-  justify-content: center;
+  max-width: 1400px;
+  padding: 30px 32px;
   margin: auto;
 }
 
 .projectDetailContainer {
-  max-width: 2000px;
-  gap: 20px;
+  gap: 40px;
   display: flex;
   margin: 0 auto;
+  position: relative;
 }
 
-/* .projectReturn {
-} */
+.projectImageContainer {
+  flex: 1;
+}
 
 .projectImage {
   border-radius: 20px;
-  width: 600px;
-  width: 50%;
-  border: 2px solid white;
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 1 / 1;
 }
 
 .projectInformationContainer {
+  flex: 1;
   display: flex;
   flex-direction: column;
   justify-content: space-evenly;
-  padding: 20px;
-  width: 50%;
   gap: 10px;
+  text-align: center;
 }
 
 .projectTitle {
-  font-size: 44px;
   text-align: center;
   margin: 0;
 }
 
 .projectText {
-  font-size: 28px;
+  font-size: clamp(20px, 2vw, 28px);
   margin: 0;
 }
 
 .projectIconsContainer {
   display: flex;
   justify-content: space-evenly;
+  margin-top: 30px;
   align-items: center;
-  padding-top: 20px;
 }
 
 .projectLink {
@@ -64,18 +62,17 @@
   align-items: center;
   gap: 20px;
   border: 2px solid white;
-  width: 300px;
-  height: 80px;
-
+  width: 340px;
+  height: 100px;
   background-color: black;
   border-radius: 10px;
-
   transition:
     transform 0.25s ease,
     box-shadow 0.25s ease;
 
   transform-origin: center;
-
+  font-size: 30px;
+  font-weight: 600;
   cursor: pointer;
 }
 
@@ -110,11 +107,42 @@
 }
 
 .projectIcon {
-  width: 40px;
+  width: 50px;
 }
 
 .projectIconText {
-  font-size: 22px;
-
   color: white;
+}
+
+@media screen and (max-width: 1000px) {
+  .projectDetailContainer {
+    gap: 30px;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .projectImage {
+    aspect-ratio: 1 / 0.7;
+  }
+
+  .projectIconsContainer {
+    gap: 10px;
+  }
+
+  .projectIconContainer {
+    width: 250px;
+    height: 73px;
+    font-size: 20px;
+  }
+
+  .projectIcon {
+    width: 40px;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .projectIconsContainer {
+    flex-direction: column;
+    gap: 20px;
+  }
 }

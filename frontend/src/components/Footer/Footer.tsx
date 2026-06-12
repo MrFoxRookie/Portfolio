@@ -33,7 +33,7 @@ function Footer() {
         </a>
       </div>
 
-      <p className={styles.footerThanks}>{texts.footer.thanks}</p>
+      {/* <p className={styles.footerThanks}>{texts.footer.thanks}</p> */}
 
       <p className={styles.footerCopyright}>
         © {new Date().getFullYear()} {texts.footer.text}

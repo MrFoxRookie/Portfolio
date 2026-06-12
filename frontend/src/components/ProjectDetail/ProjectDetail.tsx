@@ -38,40 +38,48 @@ function ProjectDetail() {
         {/* <Link to="/projects" className={styles.projectReturn}>
         Regresar a proyectos
       </Link> */}
-        <img className={styles.projectImage} src={information.image} alt="" />
+        <div className={styles.projectImageContainer}>
+          <img
+            className={styles.projectImage}
+            src={information.image}
+            alt=""
+          />{" "}
+        </div>
         <div className={styles.projectInformationContainer}>
           <h2 className={styles.projectTitle}>{information.title}</h2>
           <p className={styles.projectText}>
             {information.firstParagraph}
           </p>{" "}
-          <p className={styles.projectText}>{information.secondParagraph}</p>{" "}
-          <div className={styles.projectIconsContainer}>
-            <a
-              className={styles.projectLink}
-              href={information.githubLink}
-              target="_blank"
-            >
-              <div className={styles.projectIconContainer}>
-                <img className={styles.projectIcon} src={githubIcon} alt="" />
-                <p className={styles.projectIconText}>
-                  {language === "es" ? "Ver en Github" : "View on GitHub"}
-                </p>
-              </div>
-            </a>{" "}
-            <a
-              className={styles.projectLink}
-              href={information.liveLink}
-              target="_blank"
-            >
-              <div className={styles.projectIconContainer}>
-                <img className={styles.projectIcon} src={liveIcon} alt="" />
-                <p className={styles.projectIconText}>
-                  {language === "es" ? "Ver en vivo" : "Go to website"}
-                </p>
-              </div>
-            </a>{" "}
-          </div>
+          <p className={styles.projectText}>
+            {information.secondParagraph}
+          </p>{" "}
         </div>
+      </div>{" "}
+      <div className={styles.projectIconsContainer}>
+        <a
+          className={styles.projectLink}
+          href={information.githubLink}
+          target="_blank"
+        >
+          <div className={styles.projectIconContainer}>
+            <img className={styles.projectIcon} src={githubIcon} alt="" />
+            <p className={styles.projectIconText}>
+              {language === "es" ? "Ver en Github" : "View on GitHub"}
+            </p>
+          </div>
+        </a>{" "}
+        <a
+          className={styles.projectLink}
+          href={information.liveLink}
+          target="_blank"
+        >
+          <div className={styles.projectIconContainer}>
+            <img className={styles.projectIcon} src={liveIcon} alt="" />
+            <p className={styles.projectIconText}>
+              {language === "es" ? "Ver en vivo" : "Go to website"}
+            </p>
+          </div>
+        </a>{" "}
       </div>
     </div>
   );

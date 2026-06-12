@@ -35,6 +35,7 @@
   grid-template-columns: repeat(3, 1fr);
   flex: 1;
   gap: 20px;
+
   width: 100%;
 }
 
@@ -46,7 +47,7 @@
   flex-direction: column;
   background: black; /* o el color de tu fondo */
   transition: 0.5s ease;
-  width: 100%;
+  /* width: 100%; */
   justify-content: center;
   gap: 10px;
   padding: 10px 0;
@@ -93,19 +94,24 @@
   }
 
   .aboutGrid {
-    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(90px, 1fr));
     gap: 20px;
-    width: 90%;
+    width: 100%;
     margin: 0 auto;
   }
 
   .aboutGridCell {
     aspect-ratio: 1 / 1;
   }
+
+  .aboutGridCell:last-child {
+    grid-column: auto;
+  }
 }
 
-/* @media screen and (max-width: 450px) {
+@media screen and (max-width: 400px) {
   .aboutGrid {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
+    gap: 10px;
   }
-} */
+}
