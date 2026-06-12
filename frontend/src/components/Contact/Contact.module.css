@@ -122,6 +122,13 @@
   gap: 40px;
 }
 
+.contactIconsFirstContainer {
+  display: flex;
+  flex-direction: column;
+
+  gap: 40px;
+}
+
 .contactIconContainer {
   display: flex;
   gap: 10px;
@@ -235,7 +242,8 @@
   }
 
   .contactIconsFirstContainer {
-    display: flex;
+    flex-direction: row;
+    gap: 10px;
     justify-content: space-evenly;
   }
 
