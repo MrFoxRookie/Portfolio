@@ -224,6 +224,7 @@
     width: 100%;
     display: flex;
   }
+
   .contactText {
     font-size: 20px;
     margin-bottom: 30px;
@@ -245,6 +246,18 @@
 }
 
 @media screen and (max-width: 500px) {
+  .contactText {
+    text-align: center;
+  }
+
+  .contactInput {
+    height: 40px;
+  }
+
+  .contactTextarea {
+    height: 160px;
+  }
+
   .contactIconsFirstContainer {
     display: flex;
     flex-direction: column;
