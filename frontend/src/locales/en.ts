@@ -43,15 +43,7 @@ Thanks to my experience in commerce, I also have customer service skills, which 
       newsExplorer: {
         image: "../../assets/images/projects/news-explorer.jpeg",
         text: `News Explorer App is a news search application that provides access to a wide variety of news sources and information channels. Ideal for those who enjoy staying informed through different media outlets and perspectives from around the world.`,
-        keywords: [
-          "React",
-          "Node.js",
-          "Express",
-          "MySQL",
-          "REST API",
-          "Responsive Design",
-          "MVC",
-        ],
+        keywords: ["React", "Node.js", "Express", "MySQL", "REST API", "MVC"],
       },
       aroundTheWorld: {
         text: `Interactive social media-style platform. Around the World is an intuitive space that allows users to share and discover some of the world’s most iconic and fascinating places.`,
@@ -63,8 +55,8 @@ Thanks to my experience in commerce, I also have customer service skills, which 
           "HTML",
           "CSS",
           "Responsive Design",
-          "Flexbox",
           "Figma",
+          "UI Design",
           "BEM",
         ],
       },

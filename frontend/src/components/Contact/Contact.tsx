@@ -1,13 +1,14 @@
 import styles from "./Contact.module.css";
 import { LanguageContext } from "../context/LanguageContext";
 import { useContext } from "react";
-import { useRef } from "react";
+import { useRef, useState } from "react";
 import emailjs from "@emailjs/browser";
 import githubIcon from "../../assets/Images/icons/github.svg";
 import linkedinIcon from "../../assets/Images/icons/linkedin.svg";
 import cvIcon from "../../assets/Images/icons/curriculum.svg";
 import locationIcon from "../../assets/Images/icons/location.svg";
 import phoneIcon from "../../assets/Images/icons/phone.svg";
+import closeButton from "../../assets/Images/icons/close.svg";
 
 // import githubIcon from "../../assets/Images/icons/github.svg";
 // import linkedinIcon from "../../assets/Images/icons/linkedin.svg";
@@ -19,10 +20,13 @@ function Contact() {
   const curriculum =
     language === "es" ? "/curriculum-es.pdf" : "/curriculum-en.pdf";
 
+  const [isPopupOpen, setIsPopupOpen] = useState<boolean>(false);
+  const [popupText, setPopupText] = useState<string>("");
   const form = useRef(null);
 
   const sendEmail = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
+    setIsPopupOpen(true);
 
     if (form.current === null) return;
 
@@ -32,10 +36,16 @@ function Contact() {
       })
       .then(
         () => {
-          console.log("SUCCESS!");
+          language === "es"
+            ? setPopupText("El correo ha sido enviado.")
+            : setPopupText("The email has been sent.");
+          console.log("clickeado");
         },
-        (error) => {
-          console.log("FAILED...", error.text);
+        () => {
+          language === "es"
+            ? setPopupText("Error al enviar el email.")
+            : setPopupText("There was an error sending the email.");
+          console.log("clickeado error");
         },
       );
   };
@@ -72,24 +82,26 @@ function Contact() {
           </button>
         </form>{" "}
         <div className={styles.contactIconsContainer}>
-          <div className={styles.contactIconContainer}>
-            <img
-              className={styles.contactIcon}
-              src={locationIcon}
-              alt="Icono de locación"
-            />
-            <p className={styles.contactIconText}>
-              {texts.contact.locationText}
-            </p>
+          <div className={styles.contactIconsFirstContainer}>
+            <div className={styles.contactIconContainer}>
+              <img
+                className={styles.contactIcon}
+                src={locationIcon}
+                alt="Icono de locación"
+              />
+              <p className={styles.contactIconText}>
+                {texts.contact.locationText}
+              </p>
+            </div>
+            <a className={styles.contactIconContainer} href="tel:+529991234567">
+              <img
+                src={phoneIcon}
+                alt="Phone icon"
+                className={styles.contactIcon}
+              />
+              <p className={styles.contactIconText}>+52 999 123 4567</p>
+            </a>{" "}
           </div>
-          <a className={styles.contactIconContainer} href="tel:+529991234567">
-            <img
-              src={phoneIcon}
-              alt="Phone icon"
-              className={styles.contactIcon}
-            />
-            <p className={styles.contactIconText}>+52 999 123 4567</p>
-          </a>
           <div className={styles.contactLine}></div>
           <div className={styles.contactSocialIcons}>
             <a
@@ -133,6 +145,26 @@ function Contact() {
           </div>
         </div>
       </div>
+
+      {/* <div
+        className={`${styles.contactOverlay} ${styles.contactOverlayActive}`}
+      >
+        <div className={`${styles.contactPopup} ${styles.contactPopupActive}`}>
+          <h2 className={styles.contactPopupText}>
+            {popupText}Mensaje enviado.
+          </h2>
+          <button
+            className={styles.contactPopupButton}
+            onClick={() => setIsPopupOpen(false)}
+          >
+            <img
+              className={styles.contactPopupIcon}
+              src={closeButton}
+              alt="Icono de cerrar."
+            />
+          </button>
+        </div>
+      </div> */}
 
       {/* <p className={styles.contactText}>{texts.contact.secondParagraph}</p> */}
 

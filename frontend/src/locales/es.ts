@@ -42,15 +42,7 @@ Gracias a mi experiencia como comerciante, también cuento con habilidades en at
               brinda acceso a una gran variedad de fuentes informativas. Ideal para
               aquellos que les gusta mantenerse informados a través de distintos
               medios alrededor del mundo.`,
-        keywords: [
-          "React",
-          "Node.js",
-          "Express",
-          "MySQL",
-          "REST API",
-          "Diseño Responsivo",
-          "MVC",
-        ],
+        keywords: ["React", "Node.js", "Express", "MySQL", "REST API", "MVC"],
       },
       aroundTheWorld: {
         text: `Plataforma interactiva tipo red social. Around the World es un espacio intuitivo que permite a los usuarios compartir y descubrir algunos de los lugares más emblemáticos y fascinantes alrededor del mundo.`,
@@ -62,8 +54,8 @@ Gracias a mi experiencia como comerciante, también cuento con habilidades en at
           "HTML",
           "CSS",
           "Diseño Responsivo",
-          "Flexbox",
           "Figma",
+          "Diseño UI",
           "BEM",
         ],
       },

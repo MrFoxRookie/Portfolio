@@ -18,7 +18,7 @@ section {
 }
 
 h2 {
-  font-size: 48px;
+  font-size: clamp(37px, 3.4vw, 48px);
   margin: 70px 0;
 }
 
@@ -27,9 +27,14 @@ a {
   text-decoration: none;
 }
 
+@media screen and (max-width: 1000px) {
+  h2 {
+    margin: 40px 0;
+  }
+}
+
 @media screen and (max-width: 750px) {
   h2 {
-    font-size: 30px;
     margin: 40px 0;
   }
 }
