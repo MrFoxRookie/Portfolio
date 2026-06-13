@@ -31,6 +31,10 @@ function Header() {
 
     if (!ctx) return;
 
+    const headerElement = header;
+    const canvasElement = canvas;
+    const context = ctx;
+
     let width = window.innerWidth;
 
     let height = window.innerHeight;
@@ -83,7 +87,7 @@ function Header() {
 
     function animate() {
       if (animateHeader) {
-        ctx.clearRect(0, 0, width, height);
+        context.clearRect(0, 0, width, height);
 
         points.forEach((point) => {
           const dist = Math.sqrt(getDistance(target, point));
@@ -116,38 +120,38 @@ function Header() {
       if (!point.active) return;
 
       point.closest.forEach((close) => {
-        ctx.beginPath();
+        context.beginPath();
 
-        ctx.moveTo(point.x, point.y);
+        context.moveTo(point.x, point.y);
 
-        ctx.lineTo(close.x, close.y);
+        context.lineTo(close.x, close.y);
 
-        ctx.strokeStyle = `rgba(
+        context.strokeStyle = `rgba(
             156,
             217,
             249,
             ${point.active}
           )`;
 
-        ctx.stroke();
+        context.stroke();
       });
     }
 
     function drawCircle(point: Point) {
       if (!point.active) return;
 
-      ctx.beginPath();
+      context.beginPath();
 
-      ctx.arc(point.x, point.y, 2, 0, Math.PI * 2);
+      context.arc(point.x, point.y, 2, 0, Math.PI * 2);
 
-      ctx.fillStyle = `rgba(
+      context.fillStyle = `rgba(
         156,
         217,
         249,
         ${point.active}
       )`;
 
-      ctx.fill();
+      context.fill();
     }
 
     function mouseMove(e: MouseEvent) {
@@ -161,11 +165,11 @@ function Header() {
 
       height = window.innerHeight;
 
-      canvas.width = width;
+      canvasElement.width = width;
 
-      canvas.height = height;
+      canvasElement.height = height;
 
-      header.style.height = `${height}px`;
+      headerElement.style.height = `${height}px`;
     }
 
     function scrollCheck() {

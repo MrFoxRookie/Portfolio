@@ -1,10 +1,11 @@
 import styles from "./Navbar.module.css";
-import logo from "../../assets/Images/icons/logo.svg";
+
 import mexicanFlag from "../../assets/Images/icons/mexican-flag.svg";
 import usFlag from "../../assets/Images/icons/us-flag.svg";
 import menuButton from "../../assets/Images/icons/hamburguer-menu.svg";
 import { useContext, useState } from "react";
 import { LanguageContext } from "../context/LanguageContext";
+import { Link } from "react-router-dom";
 
 type Props = {
   handleLanguage: () => void;
@@ -18,24 +19,20 @@ function Navbar({ handleLanguage, activeSection }: Props) {
 
   return (
     <nav className={styles.navbar}>
-      {/* <a href="#home" className={styles.logoLink}>
-        <img src={logo} alt="Logo" className={styles.navbarLogo} />
-      </a> */}
-
       <ul className={styles.navbarList}>
         <li className={styles.navbarItem}>
-          <a
-            href="#home"
+          <Link
+            to="/#home"
             className={`${styles.navbarLink} ${
               activeSection === "home" ? styles.navbarLinkActive : ""
             }`}
           >
             {texts.navbar.home}
-          </a>
+          </Link>
         </li>
         <li className={styles.navbarItem}>
-          <a
-            href="#about"
+          <Link
+            to="/#about"
             className={
               activeSection === "about"
                 ? styles.navbarLinkActive
@@ -43,11 +40,11 @@ function Navbar({ handleLanguage, activeSection }: Props) {
             }
           >
             {texts.navbar.about}
-          </a>
+          </Link>
         </li>
         <li className={styles.navbarItem}>
-          <a
-            href="#projects"
+          <Link
+            to="/#projects"
             className={
               activeSection === "projects"
                 ? styles.navbarLinkActive
@@ -55,11 +52,11 @@ function Navbar({ handleLanguage, activeSection }: Props) {
             }
           >
             {texts.navbar.projects}
-          </a>
+          </Link>
         </li>
         <li className={styles.navbarItem}>
-          <a
-            href="#contact"
+          <Link
+            to="/#contact"
             className={
               activeSection === "contact"
                 ? styles.navbarLinkActive
@@ -67,7 +64,7 @@ function Navbar({ handleLanguage, activeSection }: Props) {
             }
           >
             {texts.navbar.contact}
-          </a>{" "}
+          </Link>{" "}
         </li>
       </ul>
       <button

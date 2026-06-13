@@ -13,15 +13,19 @@ import ProjectDetail from "../ProjectDetail/ProjectDetail";
 import { es } from "../../locales/es";
 import { en } from "../../locales//en";
 
-import { Route, Routes } from "react-router-dom";
+import { Route, Routes, useLocation } from "react-router-dom";
 
 function App() {
   const [language, setLanguage] = useState<"es" | "en">("es");
 
   const [activeSection, setActiveSection] = useState("");
 
+  const location = useLocation();
+
   useEffect(() => {
-    const sections = document.querySelectorAll("section");
+    if (location.pathname !== "/") return;
+
+    const sections = document.querySelectorAll("section[id]");
 
     const observer = new IntersectionObserver(
       (entries) => {
@@ -39,7 +43,7 @@ function App() {
     sections.forEach((section) => observer.observe(section));
 
     return () => observer.disconnect();
-  }, []);
+  }, [location.pathname]);
 
   const texts = language === "es" ? es : en;
 
@@ -75,13 +79,13 @@ function App() {
           <Route
             path="/:projectId"
             element={
-              <>
+              <section id="projects">
                 <Navbar
                   handleLanguage={handleLanguage}
                   activeSection={activeSection}
                 />
                 <ProjectDetail />
-              </>
+              </section>
             }
           />
         </Routes>

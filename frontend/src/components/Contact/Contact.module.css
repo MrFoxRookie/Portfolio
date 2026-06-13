@@ -104,15 +104,14 @@
   cursor: pointer;
   font-size: 20px;
   font-weight: 700;
-  background-color: white;
+  background-color: #219ebc;
   border: 2px solid black;
-  color: black;
+  color: white;
   transition: all 0.3s ease;
 }
 
 .contactButton:hover {
-  background-color: #7c3aed;
-  color: white;
+  background-color: #fb8500;
   box-shadow: 0 0 20px rgba(124, 58, 237, 0.4);
 }
 
@@ -183,7 +182,6 @@
   align-items: center;
   opacity: 0;
   pointer-events: none;
-  /* transition: 0.3s ease; */
 }
 
 .contactOverlayActive {

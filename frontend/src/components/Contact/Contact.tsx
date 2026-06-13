@@ -26,6 +26,7 @@ function Contact() {
 
   const sendEmail = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
+    setPopupText("Loading...");
     setIsPopupOpen(true);
 
     if (form.current === null) return;
@@ -39,13 +40,11 @@ function Contact() {
           language === "es"
             ? setPopupText("El correo ha sido enviado.")
             : setPopupText("The email has been sent.");
-          console.log("clickeado");
         },
         () => {
           language === "es"
             ? setPopupText("Error al enviar el email.")
             : setPopupText("There was an error sending the email.");
-          console.log("clickeado error");
         },
       );
   };
@@ -146,73 +145,26 @@ function Contact() {
         </div>
       </div>
 
-      {/* <div
-        className={`${styles.contactOverlay} ${styles.contactOverlayActive}`}
+      <div
+        className={`${styles.contactOverlay} ${
+          isPopupOpen ? styles.contactOverlayActive : ""
+        }`}
       >
-        <div className={`${styles.contactPopup} ${styles.contactPopupActive}`}>
-          <h2 className={styles.contactPopupText}>
-            {popupText}Mensaje enviado.
-          </h2>
+        <div
+          className={`${styles.contactPopup} ${
+            isPopupOpen ? styles.contactPopupActive : ""
+          }`}
+        >
+          <h2 className={styles.contactPopupText}>{popupText}</h2>
+
           <button
             className={styles.contactPopupButton}
             onClick={() => setIsPopupOpen(false)}
           >
-            <img
-              className={styles.contactPopupIcon}
-              src={closeButton}
-              alt="Icono de cerrar."
-            />
+            <img src={closeButton} alt="Icono de cerrar." />
           </button>
         </div>
-      </div> */}
-
-      {/* <p className={styles.contactText}>{texts.contact.secondParagraph}</p> */}
-
-      {/* <div className={styles.contactIconsContainer}>
-        <a
-          href="https://github.com/MrFoxRookie"
-          target="_blank"
-          rel="noreferrer"
-          aria-label="GitHub"
-          className={styles.contactItem}
-        >
-          <img src={githubIcon} alt="GitHub" className={styles.contactIcon} />
-          <span className={styles.contactIconText}>GitHub</span>
-        </a>
-
-        <a
-          href="https://www.linkedin.com/in/zahid-tejeda-amaro/"
-          target="_blank"
-          rel="noreferrer"
-          aria-label="LinkedIn"
-          className={styles.contactItem}
-        >
-          <img
-            src={linkedinIcon}
-            alt="LinkedIn"
-            className={styles.contactIcon}
-          />
-          <span className={styles.contactIconText}>LinkedIn</span>
-        </a>
-
-        <a
-          href="mailto:zahidtejedaamaro.dev@gmail.com"
-          aria-label="Email"
-          className={styles.contactItem}
-        >
-          <img src={emailIcon} alt="Email" className={styles.contactIcon} />
-          <span className={styles.contactIconText}>Email</span>
-        </a>
-
-        <a
-          href="tel:+529994994048"
-          aria-label="Phone number"
-          className={styles.contactItem}
-        >
-          <img src={phoneIcon} alt="Phone" className={styles.contactIcon} />
-          <span className={styles.contactIconText}>Phone</span>
-        </a>
-      </div> */}
+      </div>
     </div>
   );
 }
