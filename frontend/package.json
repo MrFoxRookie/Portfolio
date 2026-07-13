@@ -2,7 +2,7 @@
   "name": "frontend",
   "private": true,
   "version": "0.0.0",
-  "homepage": "https://mrfoxrookie.github.io/portfolio/",
+  "homepage": "https://zahidtejedaamaro.github.io/portfolio/",
   "type": "module",
   "scripts": {
     "dev": "vite",

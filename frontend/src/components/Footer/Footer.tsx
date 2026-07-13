@@ -11,7 +11,7 @@ function Footer() {
     <div className={styles.footer}>
       <div className={styles.footerLogosContainer}>
         <a
-          href="https://github.com/MrFoxRookie"
+          href="https://github.com/zahidtejedaamaro"
           target="_blank"
           rel="noreferrer"
           aria-label="GitHub profile"

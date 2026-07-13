@@ -3,7 +3,7 @@ import tripleEspressoImage from "../assets/Images/projects/triple-espresso.png";
 import aroundTheWorldImage from "../assets/Images/projects/around-the-world.jpeg";
 
 export const en = {
-  header: { subtitle: "Full-Stack Web Developer" },
+  header: { subtitle: "Full-Stack Web Developer", button: "Let's start" },
   navbar: {
     home: "Home",
     about: "About",

@@ -3,69 +3,13 @@
   flex-direction: column;
   align-items: center;
   position: relative;
+  margin-bottom: 100px;
 }
 
 .contactText {
   font-size: 28px;
   margin: 0 0 50px;
 }
-
-/* .contactIconsContainer {
-  display: flex;
-  gap: 40px;
-  justify-content: space-evenly;
-  flex-wrap: wrap;
-}
-
-.contactItem {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-
-  width: 320px;
-  height: 320px;
-  gap: 20px;
-
-  text-decoration: none;
-
-  background-color: #e6ddd1;
-  border: 1px solid #d2c5b5;
-  border-radius: 20px;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
-
-  transition:
-    transform 0.25s ease,
-    box-shadow 0.25s ease;
-}
-
-.contactItem:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
-}
-
-.contactIcon {
-  width: 150px;
-  transition: transform 0.25s ease;
-}
-
-.contactItem:hover .contactIcon {
-  transform: scale(1.05);
-}
-
-.contactIconText {
-  color: #1f2937;
-  text-align: center;
-  font-size: 38px;
-}
-
-.contactInfo {
-  font-size: 32px;
-  display: flex;
-  margin-top: 40px;
-  justify-content: space-evenly;
-  font-weight: 600;
-} */
 
 .contactMainContainer {
   width: 100%;
@@ -111,8 +55,11 @@
 }
 
 .contactButton:hover {
-  background-color: #fb8500;
-  box-shadow: 0 0 20px rgba(124, 58, 237, 0.4);
+  background-color: #00b4d8;
+  box-shadow:
+    0 0 10px rgba(0, 180, 216, 0.8),
+    0 0 30px rgba(0, 180, 216, 0.6),
+    0 0 60px rgba(0, 180, 216, 0.4);
 }
 
 .contactIconsContainer {

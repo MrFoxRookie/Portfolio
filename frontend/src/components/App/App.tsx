@@ -23,6 +23,13 @@ function App() {
   const location = useLocation();
 
   useEffect(() => {
+    document.title =
+      language === "es"
+        ? "Zahid Tejeda Amaro | Portafolio"
+        : "Zahid Tejeda Amaro | Portfolio";
+  }, [language]);
+
+  useEffect(() => {
     if (location.pathname !== "/") return;
 
     const sections = document.querySelectorAll("section[id]");

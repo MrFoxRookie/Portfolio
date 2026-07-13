@@ -32,6 +32,10 @@ function ProjectDetail() {
 
   const information = texts?.projectDetail?.[projectKey];
 
+  console.log("projectId:", projectId);
+  console.log("projectKey:", projectKey);
+  console.log("information:", information);
+
   return (
     <div className={styles.projectDetail}>
       <div className={styles.projectDetailContainer}>

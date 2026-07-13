@@ -224,8 +224,8 @@ function Header() {
           {texts[lang].header.subtitle}
         </h2>
       </div>
-      <a href="#about" className={styles.start}>
-        Empecemos
+      <a href="#about" className={styles.button}>
+        {texts[lang].header.button}
       </a>
     </header>
   );

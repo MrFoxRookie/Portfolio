@@ -77,7 +77,7 @@ function Contact() {
           />
 
           <button type="submit" className={styles.contactButton}>
-            {language === "es" ? "Enviar" : "Send"}
+            {language === "es" ? "Enviar mensaje" : "Send message"}
           </button>
         </form>{" "}
         <div className={styles.contactIconsContainer}>
@@ -117,7 +117,7 @@ function Contact() {
               />
             </a>{" "}
             <a
-              href="https://github.com/MrFoxRookie"
+              href="https://github.com/zahidtejedaamaro"
               target="_blank"
               rel="noreferrer"
               aria-label="GitHub"

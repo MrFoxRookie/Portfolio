@@ -1,7 +1,7 @@
 .navbar {
   position: sticky;
   top: 0;
-  background-color: #219ebc;
+  background-color: #111827;
   z-index: 1000;
   display: flex;
   justify-content: right;
@@ -37,13 +37,13 @@
 }
 
 .navbarLink:hover {
-  color: #fb8500;
+  color: #219ebc;
 }
 
 .navbarLinkActive {
   color: white;
-  border: 1px solid #fb8500;
-  background-color: #fb8500;
+  border: 1px solid #219ebc;
+  background-color: #219ebc;
   border-radius: 20px;
   padding: 5px;
 }
